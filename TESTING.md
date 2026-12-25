@@ -15,6 +15,10 @@ npm test
 npm run build
 ```
 
+## Continuous integration
+
+`.github/workflows/ci.yml` runs these on every push to `main` and every pull request: the backend suite on SQLite and on a PostgreSQL 17 service, `pip-audit` on the runtime requirements, and the frontend type-check, tests, build and `npm audit`.
+
 ## Results
 
 | Suite | Result |
