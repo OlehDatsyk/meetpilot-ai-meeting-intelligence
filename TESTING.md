@@ -19,7 +19,7 @@ npm run build
 
 | Suite | Result |
 |---|---|
-| Backend, SQLite (`pytest -W error::DeprecationWarning`) | **85 passed** |
+| Backend, SQLite (`pytest`; `pytest.ini` turns deprecation warnings into errors) | **85 passed** |
 | Backend, PostgreSQL 16 (Docker), migration-diff test excluded because it uses its own SQLite file | **84 passed** |
 | Alembic `upgrade head` and `downgrade base` on PostgreSQL 16 | Passed |
 | Frontend type-check (`tsc -b`, strict) | Passed |
